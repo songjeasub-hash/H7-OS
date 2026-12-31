@@ -1,0 +1,30 @@
+H7 OS 1.2.15 / OS ONLY / ARTFLIX
+Noncommercial theme adaptation. Changes are distributed under the
+same CC BY-NC-SA terms as the source themes. Preserve these credits,
+the original license notices and the history of modifications.
+
+ALEKFULL ARTFLIX by fagnerpc
+https://github.com/fagnerpc/Alekfull-ARTFLIX/tree/59d7edc6e9998584c4b28601c864fe1b3bf092ac
+See readme.txt (BOOT/THEMES/ARTFLIX.TXT) and README.md.
+Original system backgrounds and logos for 13 menu categories.
+FC uses nes3d artwork. DOS uses the pc logo.
+H7 changes include the Korean 4:3 system selector and list views,
+a static splash montage, media layout, and disabled music and video.
+
+Carbon v2.4 by Rookervik, based on Simple by Nils Bonenberger
+See CARBON.txt (BOOT/THEMES/CARBON.TXT).
+The Tekken collection uses Carbon's art/background/collections/Tekken.jpg
+and art/logos/collections/Tekken.png. Both files were renamed for H7.
+The images are unmodified.
+
+This OS ONLY edition restores the original H7 1.2.15 system art and
+logos, adds the empty-library guide using the Arcade background, and
+omits title cards, game files, user settings and the personal library.
+The first boot logo uses the H7 Community graphic.
+
+The original notices contain a 2.0 heading and a 4.0 license body.
+Both notices are preserved verbatim without choosing a different version.
+https://creativecommons.org/licenses/by-nc-sa/2.0/
+https://creativecommons.org/licenses/by-nc-sa/4.0/
+Third-party trademarks, characters and artwork remain subject to
+their respective owners' rights. No endorsement is implied.
